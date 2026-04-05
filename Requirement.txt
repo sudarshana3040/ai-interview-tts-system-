@@ -1,0 +1,6 @@
+Python 3.8 or above
+Anaconda or standard Python environment
+Required Python libraries:
+ gtts
+ pyttsx3
+ playsound
